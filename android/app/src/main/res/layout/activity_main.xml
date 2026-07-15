@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+
+    <TextView
+        android:id="@+id/localIpTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="IP: "
+        android:textSize="16sp"
+        android:textColor="#333"
+        android:paddingBottom="8dp" />
+
+    <EditText
+        android:id="@+id/ipEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Server IP (for sending)" />
+
+    <EditText
+        android:id="@+id/portEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Port (default 5000)" />
+
+    <Button
+        android:id="@+id/selectButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select File to Send" />
+
+    <Button
+        android:id="@+id/sendButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Send File" />
+
+    <Button
+        android:id="@+id/startServerButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Start Server" />
+
+
+    <Button
+        android:id="@+id/testConnectionButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Test Connection" />
+
+    <TextView
+        android:id="@+id/selectedFileTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No file selected"
+        android:textSize="14sp"
+        android:textColor="#333"
+        android:padding="8dp" />
+
+    <TextView
+        android:id="@+id/metricsTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Speed: 0 B/s | Progress: 0% | Bytes: 0/0"
+        android:textSize="14sp"
+        android:padding="8dp"
+        android:textColor="#333" />
+
+    <TextView
+        android:id="@+id/logTextView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#EEE"
+        android:textSize="14sp"
+        android:padding="8dp"
+        android:scrollbars="vertical" />
+
+</LinearLayout>

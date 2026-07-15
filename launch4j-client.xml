@@ -1,0 +1,21 @@
+<launch4jConfig>
+  <dontWrapJar>false</dontWrapJar>
+  <headerType>gui</headerType>
+  <jar>target/shareapp-1.0-SNAPSHOT.jar</jar>
+  <outfile>target/FileTransferClient.exe</outfile>
+  <errTitle>FileTransferClient Error</errTitle>
+  <cmdLine></cmdLine>
+  <chdir>.</chdir>
+  <priority>normal</priority>
+  <downloadUrl>https://adoptopenjdk.net/</downloadUrl>
+  <supportUrl></supportUrl>
+  <stayAlive>false</stayAlive>
+  <manifest/>
+  <icon/>
+  <jre>
+    <minVersion>17</minVersion>
+  </jre>
+  <classPath>
+    <mainClass>shareapp.FileTransferClientGUI</mainClass>
+  </classPath>
+</launch4jConfig>

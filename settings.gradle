@@ -1,0 +1,3 @@
+rootProject.name = 'shareapp'
+
+include ':android:app'
